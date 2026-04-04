@@ -1,0 +1,31 @@
+Bug #1
+Linha: 25
+Tipo: Sintaxe
+Problema: falta incluir o include do locale
+Impacto: Impacto: não compila — função setlocale não reconhecida pelo compilador
+
+Bug #2
+Linha: 45
+Tipo: sintaxe
+Problema: expression must have integral type -> falta a ,
+Impacto: não compila
+
+
+Bug #3
+Linha: 73
+Tipo: Execução
+Problema: variavel nao inicializada
+Impacto: soma começa com valor aleatório de memória,tornando o resultado da média incorreto
+
+Bug #4
+Linha: 72
+Tipo: Execução
+Problema: divisão por 0 dá erro de execução c
+Impacto: Causa omportamento inesperado como crash ou nan
+
+
+Bug #5
+Linha: 100
+Tipo: Fuga de Memoria
+Problema: memoria nao foi libertada adequadamente
+Impacto: Impacto: fuga de memória — os 10 * sizeof(Estudante) bytes alocados com malloc nunca são libertados explicitamente

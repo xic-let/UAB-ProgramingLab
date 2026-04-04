@@ -1,0 +1,44 @@
+
+TESTE 1: adicionarEstudante
+────────────────────────────────────────────────────────────────
+Objetivo: Verificar se um estudante é adicionado corretamente à lista
+Entrada: 
+  - Nome: "João"
+  - Nota: 18.5f
+Resultado Esperado:
+  - numEstudantes = 1
+  - estudantes[0].nome = "João"
+  - estudantes[0].nota = 18.5f
+
+
+TESTE 2: calcularMedia
+────────────────────────────────────────────────────────────────
+Objetivo: Calcular a média de notas de múltiplos estudantes
+Entrada:
+  - João: 16.0f
+  - Maria: 18.0f
+  - Pedro: 14.0f
+Resultado Esperado:
+  - Média = 16.0f
+  - Cálculo: (16.0 + 18.0 + 14.0) / 3 = 16.0f
+
+
+
+TESTE 3: calcularMedia_vazio
+────────────────────────────────────────────────────────────────
+Objetivo: Verificar o cálculo de média com lista vazia
+Entrada:
+  - numEstudantes = 0
+Resultado Esperado:
+  - Média = 0.0f
+  - Aborda divisão por zero
+
+
+TESTE 4: listaCheia
+────────────────────────────────────────────────────────────────
+Objetivo: Verificar adição de 10 estudantes (limite da alocação)
+Entrada:
+  - 10 iterações de adicionarEstudante()
+Resultado Esperado:
+  - numEstudantes = 10
+  - Todos os estudantes adicionados com sucesso
